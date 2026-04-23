@@ -1,0 +1,40 @@
+# depslib dependency file v1.0
+1776972721 source:c:\users\user\desktop\hospital\hospital\file.c
+	<stdio.h>
+	"file.h"
+
+1776972728 source:c:\users\user\desktop\hospital\hospital\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+	"patient.h"
+	"queue.h"
+	"observation.h"
+	"file.h"
+
+1776972716 c:\users\user\desktop\hospital\hospital\file.h
+	"patient.h"
+
+1776972677 c:\users\user\desktop\hospital\hospital\patient.h
+
+1776972689 c:\users\user\desktop\hospital\hospital\queue.h
+	"patient.h"
+
+1776972701 c:\users\user\desktop\hospital\hospital\observation.h
+	"patient.h"
+
+1776972708 source:c:\users\user\desktop\hospital\hospital\observation.c
+	<stdio.h>
+	"observation.h"
+
+1776972683 source:c:\users\user\desktop\hospital\hospital\patient.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"patient.h"
+
+1776972694 source:c:\users\user\desktop\hospital\hospital\queue.c
+	<stdio.h>
+	"queue.h"
+
